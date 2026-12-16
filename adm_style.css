@@ -1,0 +1,60 @@
+
+@import url(../static/style.css);
+
+
+/* PAGE TITLE */
+.title {
+    backdrop-filter: blur(10px);
+    color: white;
+    font-size: 20px;
+    border-radius: 30px;
+    font-weight: bold;
+    width: 50%;
+    margin: 20px auto 0;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* MAIN CONTAINER */
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 30px;
+
+    width: 90%;
+    margin: 30px auto;
+}
+
+
+/* BOTH BACKGROUND BOXES */
+#form_fundo {
+    position: relative;
+    margin: 0;
+    width: 50%;
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+
+/* REGISTERED USERS BACKGROUND */
+#form_fundo.Userlist {
+    position: relative;
+    margin: 0;
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* REGISTERED USERS CONTENT */
+div#form_frente.Userlist {
+    text-align: center;
+    font-weight: bold;
+    font-size: 14px;
+    overflow-y: auto;
+    height: 250px;
+    box-sizing: border-box;
+}

@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administrator</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='adm_style.css') }}">
+</head>
+
+<body>
+
+    <!-- PAGE TITLE -->
+    <div class="title">
+        <h1>administrator area</h1>
+    </div>
+
+    <!-- FLASH MESSAGES -->
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            <div id="flash_alert">
+                {% for message in messages %}
+                    <p>{{ message }}</p>
+                {% endfor %}
+            </div>
+        {% endif %}
+    {% endwith %}
+
+
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+
+        <!-- REGISTER NEW USER -->
+        <div id="form_fundo">
+
+            <div id="form_frente">
+
+                <h2>register new user</h2>
+
+                <form action="/registrerUser" method="POST">
+
+                    <label for="name">NAME</label><br>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="enter your name"
+                        required
+                    ><br><br>
+
+                    <label for="password">PASSWORD</label><br>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="enter your password"
+                        required
+                    ><br><br>
+
+                    <button type="submit">Cadastrar</button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- REGISTERED USERS -->
+        <div id="form_fundo" class="Userlist">
+
+            <h1>registered users</h1>
+
+            <div id="form_frente" class="Userlist">
+
+                {% if usuarios %}
+
+                    {% for c in usuarios %}
+                    <form action="/deleteuser" method="post">
+
+                        <ul>
+                            <input type="hidden" name='deleteduser' value="{{c}}">
+                            <li>NAME: {{ c['nome'] }}</li>
+                            <li>PASSWORD: {{ c['senha']}}</li>
+                        </ul>
+                        <button type="submit">DELETE</button>
+                    </form>
+                        <hr>
+
+                    {% endfor %}
+
+                {% else %}
+
+                    <h2>there are no registered users</h2>
+
+                {% endif %}
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

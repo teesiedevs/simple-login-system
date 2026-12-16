@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOME</title>
+    <link rel="stylesheet" href="../static/style.css">
+</head>
+<body>
+
+     {% set mensagem = get_flashed_messages() %}
+    {% if mensagem %}
+        <div id="flash_alert">
+            {{ mensagem[0] }}
+        </div>
+    {% endif %}
+
+
+
+    <div id="form_fundo">
+        <h1>LOGIN</h1>
+        <div id="form_frente">
+            <form action="/login" id="login" method="post">
+                <label for="nome">NAME</label>
+                <input type="text" name="name" id="nome" required placeholder="type your name">
+                <br>
+
+                <label for="password">PASSWORD</label>
+                <input type="password" name="password" id="password" required placeholder="type your password">
+
+                <button type="submit" id="btn_login">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span></span> ENTRAR
+                </button>
+            </form>
+        </div>
+    </div>
+
+</body>
+
+</html>
