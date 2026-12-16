@@ -27,3 +27,6 @@ Aplicação web desenvolvida em Python com o microframework **Flask** para auten
 ├── requirements.txt     # Dependências do projeto
 ├── templates/           # Páginas HTML (login, administrator, user)
 └── static/              # Arquivos CSS e imagens
+
+# share:
+https://simple-login-system-1-yrsu.onrender.com/
