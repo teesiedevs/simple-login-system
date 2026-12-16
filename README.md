@@ -9,6 +9,7 @@ Aplicação web desenvolvida em Python com o microframework **Flask** para auten
   - Cadastro de novos usuários.
   - Listagem de usuários registrados.
   - Exclusão de usuários cadastrados.
+  - para acessar: nome; adm senha; 4567
 - **Feedback Visual:** Alertas dinâmicos (`flash messages`) para login inválido, cadastro e exclusão.
 
 ## 🛠️ Tecnologias Utilizadas
